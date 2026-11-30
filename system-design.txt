@@ -17,7 +17,7 @@
 
 
 
-Designing Systems with Explicit Consistency Budgets
+
 Quorum Reads and Writes in Practice
 Dynamic Quorum Configuration
 Sloppy Quorums and Hinted Handoff
