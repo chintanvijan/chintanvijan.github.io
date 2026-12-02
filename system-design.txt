@@ -18,7 +18,7 @@
 
 
 
-Quorum Reads and Writes in Practice
+
 Dynamic Quorum Configuration
 Sloppy Quorums and Hinted Handoff
 Read Repair in Distributed Databases
