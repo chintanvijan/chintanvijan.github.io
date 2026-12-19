@@ -21,7 +21,7 @@
 
 
 
-Removing Serialization From High-Throughput Systems
+
 Parallelism Limits in Distributed Applications
 Designing Systems for Increasing Concurrency
 Concurrency vs Throughput: The Scaling Relationship
