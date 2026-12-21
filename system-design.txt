@@ -20,7 +20,7 @@
 
 
 
-Sloppy Quorums and Hinted Handoff
+
 Read Repair in Distributed Databases
 Anti-Entropy Replication Architecture
 Merkle Trees for Database Repair
